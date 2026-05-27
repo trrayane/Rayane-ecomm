@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+.gitignore
+.env
+.env.local
+.env.example
+server/data.json
+server/uploads
+server/.jwt-secret
+*.log
+.DS_Store
+.vite
